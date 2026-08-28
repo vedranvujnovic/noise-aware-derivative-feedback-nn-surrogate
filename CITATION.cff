@@ -5,6 +5,10 @@ type: software
 authors:
   - family-names: "Vujnović"
     given-names: "Vedran"
+version: "v1.0.0"
+date-released: 2026-08-28
+doi: 10.5281/zenodo.22144432
+repository-code: "https://github.com/vedranvujnovic/noise-aware-derivative-feedback-nn-surrogate"
 license: MIT
 preferred-citation:
   type: unpublished

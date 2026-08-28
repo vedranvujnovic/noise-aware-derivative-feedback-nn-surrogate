@@ -76,7 +76,11 @@ The surrogate is intended for first-pass estimates and parameter-space localizat
 
 ## Citation
 
-If you use this repository, please cite the accompanying manuscript and the archived Zenodo release. A Zenodo DOI will be added after the archive is created; no DOI is assigned here.
+If you use this repository, please cite the accompanying manuscript and the archived Zenodo release.
+
+Version v1.0.0 is permanently archived on Zenodo:
+
+https://doi.org/10.5281/zenodo.22144432
 
 ## License
 
