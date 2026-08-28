@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying manuscript and the archived release."
+title: "Neural-network surrogate for full-spectrum feedback optimization"
+type: software
+authors:
+  - family-names: "Vujnović"
+    given-names: "Vedran"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Noise-aware derivative feedback of a harmonic oscillator under quantum-limited position measurement"
+  authors:
+    - family-names: "Vujnović"
+      given-names: "Vedran"
+  year: 2026
